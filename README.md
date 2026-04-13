@@ -22,6 +22,7 @@ and code developed for undergraduate projects, master's dissertations, doctoral 
 
 ## Affiliation
 
+Federal Fluminense University
 Universidade Federal Fluminense (UFF)
 
 ## Contact
