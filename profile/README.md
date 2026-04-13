@@ -8,8 +8,7 @@ University research laboratory focused on climate change, Earth system science, 
 
 ## About
 
-LAMMOC hosts research projects, climate indices, reproducible workflows, technical documentation, applied tools, 
-and code developed for undergraduate projects, master's dissertations, doctoral theses, and scientific papers in climate, environmental and Artificial Inteligence studies.
+LAMMOC hosts research projects, climate indices, reproducible workflows, technical documentation, applied tools, and code developed for undergraduate projects, master's dissertations, doctoral theses, and scientific papers in climate, environmental and Artificial Inteligence studies.
 
 ## Core topics
 
@@ -22,8 +21,8 @@ and code developed for undergraduate projects, master's dissertations, doctoral 
 
 ## Affiliation
 
-Federal Fluminense University
-Universidade Federal Fluminense (UFF)
+- Federal Fluminense University
+- Universidade Federal Fluminense (UFF)
 
 ## Contact
 
